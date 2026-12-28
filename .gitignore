@@ -1,0 +1,9 @@
+# Build output
+guess-the-number
+*.o
+*.exe
+out.txt
+
+# Editor / OS files
+.DS_Store
+*.swp
